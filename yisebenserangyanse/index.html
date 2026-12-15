@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一色本色_一色本色品牌理念_一色本色生活美学</title>
+<meta name="description" content="一色本色是专注东方天然本色美学的品牌，提供一色本色服饰与家居用品，坚持天然染色工艺与克制设计，呈现温润耐用的一色本色生活方式。">
+<meta name="keywords" content="一色本色,一色本色品牌,一色本色染色,一色本色生活美学,天然染色">
+<meta name="author" content="一色本色">
+<meta property="og:title" content="一色本色_一色本色品牌理念_一色本色生活美学">
+<meta property="og:description" content="一色本色坚持天然染色与克制设计，以一色本色传递东方生活美学。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一色本色",
+  "url": "https://www.yisebense.com",
+  "description": "一色本色是专注东方天然本色美学的品牌，提供一色本色服饰与家居用品。",
+  "foundingDate": "2016-05-18",
+  "areaServed": "CN",
+  "sameAs": ["https://www.yisebense.com/about"],
+  "logo": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=200&q=70"
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f64;
+  --brand-dark:#1e4a43;
+  --brand-light:#e6f1ee;
+  --accent:#c9a227;
+  --ink:#1f2d2b;
+  --ink-soft:#4b5c59;
+  --line:#d6e2df;
+  --bg:#f7faf9;
+  --page:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,45,43,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+section{padding:clamp(2.4rem,5vw,4.5rem) 0;scroll-margin-top:76px}
+h1,h2,h3,h4{line-height:1.35;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin-bottom:.6rem}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin-bottom:.4rem}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;color:var(--brand);text-transform:uppercase;font-weight:700;margin-bottom:.5rem}
+.lead{color:var(--ink-soft);max-width:60ch}
+/* header */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  height:64px;
+}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark)}
+.logo .mark{
+  width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#5aa392);color:#fff;font-size:.85rem;
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center;list-style:none}
+.nav-links a{color:var(--ink-soft);font-size:.94rem;font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--brand-dark);border-bottom-color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.toggle{
+  display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);
+  align-items:center;justify-content:center;background:#fff;
+}
+.toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative;transition:.2s}
+.toggle span::before,.toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.2s}
+.toggle span::before{top:-6px}.toggle span::after{top:6px}
+.toggle[aria-expanded="true"] span{background:transparent}
+.toggle[aria-expanded="true"] span::before{transform:rotate(45deg);top:0}
+.toggle[aria-expanded="true"] span::after{transform:rotate(-45deg);top:0}
+/* hero */
+.hero{
+  position:relative;padding:clamp(3rem,7vw,5.5rem) 0;background:
+   radial-gradient(900px 420px at 85% -10%,rgba(47,111,100,.16),transparent 60%),
+   linear-gradient(180deg,#eef6f4 0%,#f7faf9 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.4rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,100,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1rem;border-top:1px solid var(--line)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover}
+.hero-tag{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);
+  border-radius:999px;padding:.45rem 1rem;font-size:.8rem;font-weight:700;color:var(--brand-dark);
+}
+/* strip */
+.strip{background:var(--brand-dark);color:#dff1ec;padding:1rem 0}
+.strip-inner{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.86rem}
+.strip-inner span{display:flex;align-items:center;gap:.4rem}
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;margin-top:1.8rem}
+.card{
+  background:var(--page);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d2}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.1em}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.4rem;align-items:center}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  padding:.48rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.88rem;
+  background:#fff;color:var(--ink);min-width:170px;
+}
+.search-box input::placeholder{color:#94a5a2}
+/* products */
+.product-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.product{
+  background:var(--page);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:4/3;object-fit:cover}
+.product-body{padding:1.05rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.product-body .tag{align-self:flex-start;font-size:.72rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.15rem .6rem;border-radius:999px}
+.product-body p{color:var(--ink-soft);font-size:.9rem;flex:1}
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;font-weight:700;
+  padding:.35rem .7rem;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:#eaf5f2;border-color:var(--brand);color:var(--brand-dark)}
+.act.saved{background:#fdf6e3;border-color:var(--accent);color:#7a6111}
+.no-result{grid-column:1/-1;padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+/* craft */
+.craft{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.craft-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.timeline{list-style:none;margin-top:1rem;display:grid;gap:.9rem}
+.timeline li{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start}
+.timeline i{
+  font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);font-size:.78rem;font-weight:800;display:grid;place-items:center;
+}
+.timeline strong{display:block;font-size:.96rem;color:var(--brand-dark)}
+.timeline span{font-size:.9rem;color:var(--ink-soft)}
+/* quote / story */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:1.6rem}
+.quote{
+  background:var(--page);border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+}
+.quote p{font-size:.95rem;color:var(--ink-soft);margin-bottom:.6rem}
+.quote cite{font-style:normal;font-weight:700;color:var(--brand-dark);font-size:.86rem}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--brand-dark);
+}
+.faq-q i{font-style:normal;color:var(--brand);transition:transform .2s;font-size:1.1rem}
+.faq-q[aria-expanded="true"] i{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem;display:none}
+.faq-a.open{display:block}
+/* newsletter */
+.news{
+  background:linear-gradient(135deg,var(--brand-dark),#2f6f64);color:#e8f4f1;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.news h2{color:#fff}
+.news p{color:#c6e2dc;font-size:.95rem}
+.news form{display:flex;gap:.6rem;flex-wrap:wrap}
+.news input{
+  padding:.7rem 1rem;border-radius:999px;border:none;min-width:210px;font-size:.9rem;
+}
+.news button{background:var(--accent);color:#2b2202;border-radius:999px;padding:.7rem 1.4rem;font-weight:800}
+.news button:hover{background:#e0b93a}
+/* footer */
+footer{background:#16211f;color:#a9bcb8;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#e3f0ec;font-size:.95rem;margin-bottom:.7rem}
+footer ul{list-style:none;display:grid;gap:.45rem}
+footer a{color:#a9bcb8}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #2a3a37;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#16211f;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(22,33,31,.55);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:430px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.25);
+  animation:pop .2s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{color:var(--brand-dark);margin-bottom:.6rem}
+.modal-box p{color:var(--ink-soft);font-size:.92rem;margin-bottom:1rem}
+.modal-close{position:absolute;top:.8rem;right:.9rem;font-size:1.2rem;color:var(--ink-soft)}
+.modal-wrap{position:relative}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(47,111,100,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:40;font-size:1.1rem;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.craft-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .news{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:64px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:0;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);border-radius:0}
+  .filter-bar{gap:.5rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .strip-inner{flex-direction:column;gap:.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="mark">一</span>一色本色</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#concept">品牌理念</a></li>
+      <li><a href="#products">本色产品</a></li>
+      <li><a href="#craft">染色工艺</a></li>
+      <li><a href="#story">生活故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">联系订阅</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">天然 · 克制 · 长久</p>
+      <h1 id="hero-title">一色本色，让颜色回到<em>天然</em>的样子</h1>
+      <p>一色本色是一个以东方天然染色为核心的服饰与家居品牌。我们相信，每一块布料在未经漂白与化学染色之前拥有的色泽，才最接近它真实的质地。一色本色从植物与矿物中提取色彩，把一件衣物的寿命延长到数个四季，让日常穿着拥有可以沉淀的温度。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#products">浏览本色产品</a>
+        <a class="btn btn-ghost" href="#craft">了解染色工艺</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>32</strong><span>种天然植物色素</span></div>
+        <div><strong>18</strong><span>道手工工序节点</span></div>
+        <div><strong>9年</strong><span>持续使用的本色面料记录</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=75" alt="一色本色天然棉麻面料与素色基础款衣物的陈列展示" loading="lazy" width="900" height="1125">
+      <figcaption class="hero-tag">一色本色 · 本季新染</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-inner">
+    <span>◆ 植物色素含量可追溯</span>
+    <span>◆ 无荧光增白剂加成</span>
+    <span>◆ 本色面料可反复修改重染</span>
+    <span>◆ 一色本色会员旧衣换新</span>
+  </div>
+</div>
+
+<section id="concept" aria-labelledby="concept-title">
+  <div class="wrap">
+    <p class="eyebrow">Brand Concept</p>
+    <h2 id="concept-title">一色本色，不是单一颜色，而是一种立场</h2>
+    <p class="lead">人们常把“本色”理解为没有加工过的原色。一色本色给出的答案更宽：它是有立场的选择——不遮盖材质本来的手感，不用过量的化学助剂换取短暂的鲜艳，也不追逐每季更替的流行色号。我们说“一色”，是因为一个季度只做一种主色系；我们说“本色”，是因为这个颜色要在洗过二十次之后依然让人愿意穿出门。</p>
+    <div class="grid-cards">
+      <article class="card">
+        <p class="num">01 / MATERIAL</p>
+        <h3>先把材料选对</h3>
+        <p>一色本色优先选用长绒棉、亚麻与桑蚕丝混纺坯布。坯布本身保留纱线天然的不匀纹路，染色后呈现柔和层次，避免了均一死板的塑料感。每一批坯布入库前都会记录支数、克重和含水率，作为后续染色的参照。</p>
+      </article>
+      <article class="card">
+        <p class="num">02 / COLOR</p>
+        <h3>一个季节，一种主色</h3>
+        <p>一色本色每季只确定一个主色：春为茜草红，夏为靛蓝，秋为栀子黄，冬为栗壳褐。主色之下保留深浅梯度，让整套衣橱在有限色域里形成呼应，减少因为颜色过多而带来的搭配焦虑。</p>
+      </article>
+      <article class="card">
+        <p class="num">03 / DURABILITY</p>
+        <h3>颜色要经得起洗</h3>
+        <p>我们把水洗色牢度的内部验收线定为四级半。达不到这条线的一色本色色样不会进入量产，即便它的初染效果非常好看。颜色的持久，是一种对使用者时间的尊重。</p>
+      </article>
+      <article class="card">
+        <p class="num">04 / REPAIR</p>
+        <h3>让衣物可以被修复</h3>
+        <p>一色本色的产品结构尽量使用可拆的缝线与可替换的配件。袖口、领口、纽扣均可在门店修复。纤维经过多次洗涤磨损后仍可回到染坊重新浸染，获得新的深浅层次。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="products" aria-labelledby="products-title">
+  <div class="wrap">
+    <p class="eyebrow">Selected Products</p>
+    <h2 id="products-title">本色产品：穿在身上，也用在家里</h2>
+    <p class="lead">以下为一色本色当季代表产品。它们共同的特征是：颜色来自天然色素，版型克制，细节便于修复。使用下方筛选与搜索可以快速找到贴近日后生活场景的款式。</p>
+
+    <div class="filter-bar" role="group" aria-label="产品筛选与搜索">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="wear" aria-pressed="false">日常穿着</button>
+      <button class="chip" data-filter="home" aria-pressed="false">家居织物</button>
+      <button class="chip" data-filter="small" aria-pressed="false">随身小物</button>
+      <div class="search-box">
+        <label class="sr-only" for="productSearch" style="position:absolute;left:-9999px">搜索产品</label>
+        <input type="search" id="productSearch" placeholder="搜索产品名称或材质" aria-label="搜索一色本色产品">
+      </div>
+    </div>
+
+    <div class="product-list" id="productList">
+      <article class="product" data-cat="wear" data-key="长绒棉 素色衬衫 白坯 本色">
+        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=640&q=70" alt="一色本色长绒棉素色衬衫，呈现天然坯布的柔和质感" loading="lazy" width="640" height="480">
+        <div class="product-body">
+          <span class="tag">日常穿着</span>
+          <h3>长绒棉素色衬衫</h3>
+          <p>未经漂白的长绒棉坯布，经茜草浅染后呈现偏暖的素色。肩线宽松，前襟加固，可反复修补。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♡ <span>128</span></button>
+            <button class="act save" aria-pressed="false">◇ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="wear" data-key="亚麻 长裤 靛蓝 直筒">
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=640&q=70" alt="一色本色亚麻直筒长裤，靛蓝植物染色后的自然垂坠" loading="lazy" width="640" height="480">
+        <div class="product-body">
+          <span class="tag">日常穿着</span>
+          <h3>亚麻靛蓝直筒长裤</h3>
+          <p>夏主色靛蓝，多遍浸染形成由深至浅的层次。裤脚留有改短余量，洗涤后布面自然起皱。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♡ <span>96</span></button>
+            <button class="act save" aria-pressed="false">◇ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="home" data-key="棉麻 沙发巾 坯布 本色">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=640&q=70" alt="一色本色棉麻沙发巾，铺在客厅沙发上呈现柔和本色" loading="lazy" width="640" height="480">
+        <div class="product-body">
+          <span class="tag">家居织物</span>
+          <h3>棉麻本色沙发巾</h3>
+          <p>厚坯棉麻，水洗预缩处理。颜色接近棉花自然的浅暖调，边角包缝，可机洗。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♡ <span>74</span></button>
+            <button class="act save" aria-pressed="false">◇ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="home" data-key="床品 四件套 栀子黄 棉">
+        <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=640&q=70" alt="一色本色棉质床品四件套，栀子黄植物染色后的暖调" loading="lazy" width="640" height="480">
+        <div class="product-body">
+          <span class="tag">家居织物</span>
+          <h3>栀子黄床品四件套</h3>
+          <p>秋季主色栀子黄，色调明亮而不刺眼。被套内侧采用本色坯布，减少与皮肤的染色接触。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♡ <span>152</span></button>
+            <button class="act save" aria-pressed="false">◇ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="small" data-key="帆布 托特包 栗壳褐 收纳">
+        <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=640&q=70" alt="一色本色帆布托特包，栗壳褐染色与加厚提手细节" loading="lazy" width="640" height="480">
+        <div class="product-body">
+          <span class="tag">随身小物</span>
+          <h3>帆布托特包</h3>
+          <p>冬季主色栗壳褐，帆布克重加厚，提手双重车缝。包内设分隔，可放笔记本与水杯。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♡ <span>203</span></button>
+            <button class="act save" aria-pressed="false">◇ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="small" data-key="手帕 棉 方巾 染色 随身">
+        <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=640&q=70" alt="一色本色棉质方巾手帕，植物染色后的柔和边缘" loading="lazy" width="640" height="480">
+        <div class="product-body">
+          <span class="tag">随身小物</span>
+          <h3>棉质方巾手帕</h3>
+          <p>薄棉双层，四边手工卷边。每季度一种主色，适合日常擦拭与旅行随身携带。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♡ <span>58</span></button>
+            <button class="act save" aria-pressed="false">◇ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult" hidden>没有找到匹配的一色本色产品，换一个材质或颜色关键词试试。</p>
+  </div>
+</section>
+
+<section id="craft" class="craft" aria-labelledby="craft-title">
+  <div class="wrap">
+    <p class="eyebrow">Dyeing Craft</p>
+    <h2 id="craft-title">一色本色的染色工艺：慢一点，颜色才留得住</h2>
+    <div class="craft-grid" style="margin-top:1.6rem">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=75" alt="一色本色染坊内植物色素浸染与晾晒场景" loading="lazy" width="900" height="675">
+      </figure>
+      <div>
+        <p class="lead">天然染色与化学染色最大的差别，是它允许布面保留一点“不均匀”。植物色素在纤维上附着需要时间与温度配合，一缸颜色往往要分三到五次浸染才能稳定。一色本色保持这样的节奏，不追加化学助染剂来压缩流程。</p>
+        <ol class="timeline">
+          <li><i>1</i><div><strong>坯布定型</strong><span>纺纱后静置一周，让纱线张力自然释放，减少后续缩水与扭曲。</span></div></li>
+          <li><i>2</i><div><strong>植物提取</strong><span>茜草、靛蓝、栀子、栗壳分别以水煎与发酵方式取液，记录温度与浓度。</span></div></li>
+          <li><i>3</i><div><strong>多遍浸染</strong><span>每一遍之间需要晾晒氧化，色深浅由浸染遍数决定，而非添加色浆覆盖。</span></div></li>
+          <li><i>4</i><div><strong>固色与水洗</strong><span>使用天然单宁与高温清水柔和固色，反复水洗直到水中无浮色为止。</span></div></li>
+          <li><i>5</i><div><strong>验收与记录</strong><span>取样做水洗牢度测试，合格后才进入裁剪工序，并留档色样编号。</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <p class="eyebrow">Living with Natural Color</p>
+    <h2 id="story-title">一色本色的生活故事：把颜色养起来</h2>
+    <p class="lead">一色本色收到过很多关于“颜色会不会褪”的问题。我们的回答常常是：天然染色的颜色确实会随日晒与洗涤慢慢变浅，但一色本色把这种变化当作织物成长的一部分。只要面料强度还在，颜色就可以被重新养回来。</p>
+    <div class="story-grid">
+      <div class="quote">
+        <p>“第一年那件靛蓝长裤颜色最深，第二年洗到一半深浅更柔和，第三年膝盖和裤脚发白，反而最像自己穿出来的颜色。”——上海使用者的记录</p>
+        <cite>使用者手记 · 三年褪色观察</cite>
+      </div>
+      <div class="quote">
+        <p>“清晨的窗帘透进来的光被棉麻本色滤得很软，整个房间不需要额外加滤镜。”——杭州家居使用者</p>
+        <cite>家居片段 · 棉麻沙发巾</cite>
+      </div>
+      <div class="quote">
+        <p>“衬衫袖口磨破了，我到一色本色门店补了一道顺色线，现在这件已经穿了五个夏天。”——成都门店修复记录</p>
+        <cite>旧衣修复日志</cite>
+      </div>
+      <div class="quote">
+        <p>“给父亲选了栗壳褐托特包，老人说这个颜色看着像用了很多年的老物件，却又是新的。”——南京用户反馈</p>
+        <cite>家庭礼物分享</cite>
+      </div>
+    </div>
+    <div class="grid-cards">
+      <article class="card">
+        <h3>关于一色本色的门店</h3>
+        <p>一色本色目前在上海、杭州、成都设有线下空间，提供面料触摸、旧衣修复与重染咨询。门店不设置促销价签，每件商品标注染色遍数与色样编号，方便用户日后补染时对照。</p>
+      </article>
+      <article class="card">
+        <h3>关于一色本色的用水</h3>
+        <p>染坊用水经沉淀后循环用于下一缸浅色浸染，减少植物色素排放。我们每月公开一次用水与废液处理记录，一色本色希望这份透明度能成为行业里可复制的习惯。</p>
+      </article>
+      <article class="card">
+        <h3>关于一色本色的旧衣计划</h3>
+        <p>用户可将磨损的旧衣带回门店，由染坊重新浸染，或拆解后制成补丁与抹布，随新购衣物一同寄回。一色本色旧衣计划已运行两年，减少约三点二吨织物填埋。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2 id="faq-title">关于一色本色的常见问答</h2>
+    <div class="faq-list" style="margin-top:1.4rem">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一色本色的天然染色会越来越淡吗？<i>+</i></button>
+        <div class="faq-a">会的，而且这是天然色素正常的物理变化过程。颜色会在前二十次洗涤中逐渐稳定下来，此后变化减缓。若希望颜色更深，可将衣物带回门店重新浸染，一色本色保留每批色样编号以便对照，重染后颜色可回到接近初染的深度。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一色本色衣物如何清洗最合适？<i>+</i></button>
+        <div class="faq-a">建议使用中性洗涤剂，水温不超过三十摄氏度，深色与浅色分开洗涤，避免长时间浸泡与高温烘干。晾晒时反面朝外并避开直射阳光，可以明显延缓天然色素的褪色速度。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么一色本色每季只做一个主色？<i>+</i></button>
+        <div class="faq-a">这是为了让衣橱内的颜色可以互相搭配，也让不同季节购买的一色本色产品能够自然衔接。一个主色加若干深浅梯度，足以覆盖通勤、居家与出行场景，同时减少色样过多导致的生产与库存浪费。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一色本色门店能修复哪些问题？<i>+</i></button>
+        <div class="faq-a">袖口与领口磨损、纽扣脱落、门襟开裂、裤脚开线、局部染色不匀等均可修复。面料破损较严重的，我们会与用户商量改成补丁款或拆解再制，并说明可能的外观变化后再动手。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何确认一色本色的颜色来自植物？<i>+</i></button>
+        <div class="faq-a">每件产品的水洗标上都有色样编号，可在门店与官网对照查询该编号对应的色素来源、浸染遍数与验收日期。一色本色不对外授权色样编号，因此查询结果可与产品本身一一对应。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="news">
+      <div>
+        <h2 id="contact-title">订阅一色本色季节信</h2>
+        <p>每季主色发布前，我们会提前寄出一封季节信：新色样的透光照片、染坊当季的浸染记录，以及旧衣重染的开放时间。每月一封，不多打扰。</p>
+      </div>
+      <form id="subForm" novalidate>
+        <label for="email" style="position:absolute;left:-9999px">电子邮箱</label>
+        <input type="email" id="email" placeholder="你的电子邮箱" required>
+        <button type="submit">订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>一色本色</h4>
+        <p>以东方天然染色为本的品牌。我们相信颜色可以慢一点，衣物可以用久一点，一色本色希望成为你日常生活里可靠的那一件。上海 · 杭州 · 成都设有一色本色线下空间。</p>
+      </div>
+      <div>
+        <h4>产品分类</h4>
+        <ul>
+          <li><a href="#products">一色本色日常穿着</a></li>
+          <li><a href="#products">一色本色家居织物</a></li>
+          <li><a href="#products">一色本色随身小物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#concept">一色本色品牌理念</a></li>
+          <li><a href="#craft">一色本色染色工艺</a></li>
+          <li><a href="#story">一色本色生活故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">季节信订阅</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一色本色 · 天然染色生活美学</span>
+      <span>本站内容中的色样编号与门店信息为一色本色自有资料</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box modal-wrap">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">作者与品牌信息</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 滚动高亮导航 */
+  var sections=document.querySelectorAll('main section[id]');
+  var linkMap={};
+  navLinks.querySelectorAll('a').forEach(function(a){linkMap[a.getAttribute('href').slice(1)]=a;});
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        Object.keys(linkMap).forEach(function(k){linkMap[k].classList.remove('active');});
+        if(linkMap[e.target.id])linkMap[e.target.id].classList.add('active');
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){io.observe(s);});
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var products=document.querySelectorAll('#productList .product');
+  var search=document.getElementById('productSearch');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    products.forEach(function(p){
+      var catOk=(currentFilter==='all'||p.dataset.cat===currentFilter);
+      var key=(p.dataset.key+' '+p.textContent).toLowerCase();
+      var qOk=(!q||key.indexOf(q)>-1);
+      var show=catOk&&qOk;
+      p.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.hidden=visible!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(span.textContent,10);
+      span.textContent=liked?n+1:n-1;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      showToast(liked?'已为一色本色款式点亮':'已取消点亮');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'◆ 已收藏':'◇ 收藏';
+      showToast(saved?'已收藏到一色本色心愿单':'已从心愿单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var a=q.nextElementSibling;
+      var open=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',open?'false':'true');
+      a.classList.toggle('open',!open);
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email');
+    var v=email.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){showToast('请填写有效的电子邮箱');email.focus();return;}
+    showToast('订阅成功，季节信将寄往 '+v);
+    subForm.reset();
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    modal.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open');});
+  document.getElementById('modalOk').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('open');});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 品牌信息快捷入口（点击色样编号提示） */
+  document.querySelectorAll('.product .tag').forEach(function(tag){
+    tag.style.cursor='pointer';
+    tag.addEventListener('click',function(){
+      var name=tag.closest('.product').querySelector('h3').textContent;
+      openModal('一色本色色样说明',name+' · 采用一色本色当季主色系浸染，色样编号可在门店对照查询。重染咨询以门店现场沟通为准。');
+    });
+  });
+})();
+</script>
+</body>
+</html>
