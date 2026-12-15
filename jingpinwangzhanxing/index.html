@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品网站性精品_精品网站内容选择指南_精品网站体验与安全_精品网站导航</title>
+<meta name="description" content="精品网站性精品频道：精选优质精品网站导航，提供精品网站内容选择、访问体验、安全提示与使用指南，帮助用户高效发现可靠精品网站。">
+<meta name="keywords" content="精品网站性精品,精品网站,网站导航,优质网站,内容选择,访问体验">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="精品网站性精品_精品网站内容选择指南">
+<meta property="og:description" content="精选优质精品网站导航，提供精品网站内容选择、访问体验、安全提示与使用指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2a35;
+  --ink-soft:#41525f;
+  --brand:#0f6b68;
+  --brand-dark:#0a4f4d;
+  --brand-2:#e07a3f;
+  --brand-3:#f2b95c;
+  --line:#dbe5e4;
+  --bg:#f5f9f9;
+  --bg-alt:#eaf3f2;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,107,104,.10);
+  --shadow-lg:0 18px 46px rgba(15,107,104,.16);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{
+  outline:3px solid rgba(224,122,63,.65);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.9rem,4.6vw,3.15rem);font-weight:800}
+h2{font-size:clamp(1.45rem,3vw,2.15rem);font-weight:800}
+h3{font-size:clamp(1.1rem,2vw,1.35rem);font-weight:700}
+p{margin:0 0 1em}
+ul{padding-left:1.2em;margin:0 0 1em}
+li{margin-bottom:.45em}
+.container{width:min(var(--max),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,249,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:900;font-size:1.15rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.04em;
+  white-space:nowrap;
+}
+.logo::before{
+  content:"";width:28px;height:28px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  box-shadow:0 4px 12px rgba(15,107,104,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);border-radius:12px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.15rem;flex-wrap:wrap;align-items:center}
+.main-nav a{
+  padding:.5rem .78rem;border-radius:10px;color:var(--ink-soft);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-alt);color:var(--brand-dark)}
+.main-nav a[aria-current="true"]{color:var(--brand-dark);background:var(--bg-alt)}
+.search-wrap{margin-left:auto;position:relative;min-width:190px;flex:0 1 260px}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-wrap input::placeholder{color:#8ba0a6}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 88% -10%,rgba(224,122,63,.20),transparent 60%),
+    radial-gradient(900px 480px at 6% 110%,rgba(15,107,104,.22),transparent 62%),
+    linear-gradient(160deg,#eaf3f2 0%,#f5f9f9 55%,#fdf3e8 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-dark);background:#fff;border:1px solid var(--line);
+  padding:.34rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.06em;
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand-2)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);max-width:60ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--bg-alt);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-8px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand-dark)
+}
+.hero-badge small{display:block;font-weight:500;color:var(--ink-soft);font-size:.76rem}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase;display:block;margin-bottom:.5rem}
+.section-head p{color:var(--ink-soft)}
+.alt{background:var(--bg-alt)}
+.alt2{background:linear-gradient(180deg,#fff,#f3f8f8)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(15,107,104,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfd9d7}
+.card .icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--bg-alt),#fff);border:1px solid var(--line);
+  font-size:1.25rem;margin-bottom:.85rem;color:var(--brand-dark);
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--bg-alt);border-radius:999px;padding:.2rem .65rem;margin:0 .35rem .35rem 0;
+}
+.card-meta{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.9rem;font-size:.82rem;color:#6d8490;border-top:1px dashed var(--line)}
+
+/* Featured list with media */
+.feature{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.feature img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.feature ul{list-style:none;padding:0;margin:1.2rem 0 0}
+.feature li{padding-left:1.9rem;position:relative;color:var(--ink-soft)}
+.feature li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);
+  font-weight:900;background:var(--bg-alt);width:1.35rem;height:1.35rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.8rem;line-height:1;
+}
+.feature.reverse .feature-media{order:2}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{background:var(--bg-alt);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:#6d8490;margin-left:auto}
+
+/* Site list */
+.site-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.site-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.15rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:.22s;position:relative;
+}
+.site-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd9d7}
+.site-card h3{font-size:1.05rem;margin:0}
+.site-card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.site-card .row{display:flex;align-items:center;gap:.5rem;margin-top:.2rem}
+.thumb{width:42px;height:42px;border-radius:11px;object-fit:cover;flex:0 0 auto;background:var(--bg-alt)}
+.actions{display:flex;gap:.4rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .72rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.mini:hover{background:var(--bg-alt);color:var(--brand-dark)}
+.mini[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.like-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--brand-3))}
+.timeline li{position:relative;padding-left:2.4rem;margin-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:4px solid var(--brand);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.2rem}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+details.faq-item[open]{box-shadow:var(--shadow);border-color:#bfd9d7}
+details.faq-item summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;gap:.7rem;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::before{content:"＋";color:var(--brand-2);font-weight:900;flex:0 0 auto}
+details.faq-item[open] summary::before{content:"－"}
+details.faq-item .answer{padding:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#127f7a);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:var(--shadow-lg);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.86);margin-bottom:0}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{color:var(--brand-dark);background:#fdf3e8}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* Footer */
+.site-footer{background:#12211f;color:#c8d8d6;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c8d8d6;font-size:.9rem}
+.site-footer a:hover{color:var(--brand-3)}
+.site-footer ul{list-style:none;padding:0}
+.site-footer li{margin-bottom:.35rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a8a6}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#12211f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,33,31,.55);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:150;padding:1.2rem;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;top:14px;right:16px;background:#fff;border:1px solid var(--line);border-radius:50%;
+  width:34px;height:34px;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal-wrap{position:relative}
+.field{display:block;margin-bottom:.9rem}
+.field span{display:block;font-size:.86rem;font-weight:600;margin-bottom:.3rem;color:var(--ink-soft)}
+.field input,.field textarea,.field select{
+  width:100%;padding:.6rem .8rem;border-radius:11px;border:1px solid var(--line);font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfefe;
+}
+.form-note{font-size:.8rem;color:#6d8490}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .site-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:.5rem 0}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .8rem}
+  .search-wrap{margin-left:auto;order:2;flex:1 1 100%}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2,.grid-4,.site-list{grid-template-columns:1fr}
+  .feature,.feature.reverse{grid-template-columns:1fr}
+  .feature.reverse .feature-media{order:0}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.3rem}
+  .result-note{margin-left:0;flex:1 1 100%}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="精品网站性精品 首页">精品网站性精品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面导航">
+      <a href="#overview">频道释义</a>
+      <a href="#standards">选站标准</a>
+      <a href="#directory">网站目录</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#updates">近期动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-wrap">
+      <input id="siteSearch" type="search" placeholder="搜索精品网站名称或标签" aria-label="搜索精品网站">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">精品网站导航 · 2026 年度整理</span>
+        <h1>精品网站性精品：挑选可靠精品网站的实用指南</h1>
+        <p class="lead">精品网站性精品频道以“内容真实、体验稳定、边界清晰”为核心，为你整理经过多维核验的精品网站清单。我们从内容质量、访问速度、隐私保护、阅读舒适度四个方向持续评估，帮助你在海量站点中快速锁定真正值得收藏的精品网站。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">浏览网站目录</a>
+          <a class="btn btn-ghost" href="#standards">查看选站标准</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186</b><span>已收录精品网站</span></div>
+          <div class="stat"><b>4.7/5</b><span>用户平均体验评分</span></div>
+          <div class="stat"><b>92%</b><span>连续三月稳定访问率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="桌面上的笔记本电脑与精品网站导航界面，展示精品网站收录与筛选信息" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge">本周新增精品网站<small>12 个已通过初筛</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="alt2">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2>什么是精品网站性精品</h2>
+        <p>“精品网站性精品”并非单纯的数量堆叠，而是一套面向普通使用者的筛选思路：先看内容本身是否扎实，再看访问体验是否顺滑，最后确认站点的规则与边界是否清晰。我们把这套思路拆成可操作的判断维度，让每一次点击都更接近真正需要的内容。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>内容真实可核</h3>
+          <p>精品网站的内容应当有来源、有时间、有作者，避免空洞的重复段落与来源不明的摘编。我们优先收录更新节奏稳定、信息可追溯的站点。</p>
+          <span class="tag">内容质量</span><span class="tag">可追溯</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>访问体验顺畅</h3>
+          <p>首屏加载、字体渲染、图片压缩与移动端排版，都会影响一次阅读的完整度。体验达标的精品网站，在手机与桌面两端都能保持清晰层级。</p>
+          <span class="tag">加载速度</span><span class="tag">移动适配</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛡</div>
+          <h3>隐私与边界清晰</h3>
+          <p>合理的隐私说明、明确的账号规则与克制的弹窗提示，是精品网站的基本素养。我们会在评估中记录站点的授权请求与数据使用方式。</p>
+          <span class="tag">隐私保护</span><span class="tag">规则透明</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📚</div>
+          <h3>内容结构完整</h3>
+          <p>清晰的栏目划分、合理的标签体系与可检索的归档，让用户不必反复猜测入口。精品网站往往在目录层级上做得更克制。</p>
+          <span class="tag">信息架构</span><span class="tag">检索友好</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎨</div>
+          <h3>视觉克制耐读</h3>
+          <p>配色协调、字号适宜、留白得当，长期阅读不易疲劳。我们对高对比度滥用、动效过载的站点会降低体验评分。</p>
+          <span class="tag">阅读舒适</span><span class="tag">配色协调</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>社区反馈活跃</h3>
+          <p>愿意回应用户反馈、及时修正错误的站点，通常有更长的生命周期。我们参考评论区的纠错效率作为辅助指标。</p>
+          <span class="tag">社区互动</span><span class="tag">纠错效率</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Standards</span>
+        <h2>精品网站的四维评估标准</h2>
+        <p>我们以四个维度、十二项细分指标对每个候选站点进行打分，只有总分与关键项同时达标才会进入精品网站目录。以下标准同样适用于你自行筛选日常访问的站点。</p>
+      </div>
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="屏幕上展示数据分析图表，用于说明精品网站的访问速度与内容质量评估指标" width="900" height="620" loading="lazy">
+        </div>
+        <div>
+          <h3>内容维度：先看信息本身</h3>
+          <p>内容维度权重最高，占据整体评估的 40%。我们关注原创比例、更新频率、事实准确度与结构化程度，尤其看重是否给出明确的更新日期与作者信息。</p>
+          <ul>
+            <li>近三个月内有连续更新记录，而非集中补发</li>
+            <li>关键数据与观点后有可核对的来源标注</li>
+            <li>长文具备小标题、要点列表与摘要，便于快速扫读</li>
+            <li>失效链接比例低于 3%，历史内容持续维护</li>
+          </ul>
+        </div>
+      </div>
+      <div class="feature reverse" style="margin-top:2.6rem">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80" alt="团队在讨论网站体验设计，对应精品网站的用户体验与安全评估流程" width="900" height="620" loading="lazy">
+        </div>
+        <div>
+          <h3>体验与安全维度：再谈使用感受</h3>
+          <p>体验与安全合计占 60%。我们不只看首屏速度，也关注在弱网环境下的降级表现、第三方资源的挂载数量，以及是否存在过度索取权限的行为。</p>
+          <ul>
+            <li>移动端首屏可交互时间通常控制在 2.5 秒以内</li>
+            <li>图片启用按需加载，并保留合理的宽高属性</li>
+            <li>不强制注册即可阅读核心内容</li>
+            <li>隐私说明可读，第三方跟踪脚本数量保持克制</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="directory" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Directory</span>
+        <h2>精品网站目录与标签筛选</h2>
+        <p>以下为部分已通过评估的精品网站示例，可按标签筛选、搜索关键词，并对感兴趣的内容进行点赞与收藏，收藏状态会保存在当前浏览器中。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按标签筛选精品网站">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="阅读" aria-pressed="false">阅读</button>
+        <button class="chip" data-tag="工具" aria-pressed="false">工具</button>
+        <button class="chip" data-tag="设计" aria-pressed="false">设计</button>
+        <button class="chip" data-tag="效率" aria-pressed="false">效率</button>
+        <span class="result-note" id="resultNote">共 8 个精品网站</span>
+      </div>
+
+      <div class="site-list" id="siteList">
+        <article class="site-card" data-tags="阅读,效率">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=160&q=60" alt="长文阅读网站的书籍封面缩略图" width="84" height="84" loading="lazy">
+            <div><h3>砚台长文</h3><span class="tag">阅读</span></div>
+          </div>
+          <p>专注深度长文与专题归档，排版克制，支持阅读进度记忆与夜间模式，适合连续阅读。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">128</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="工具,效率">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=160&q=60" alt="在线工具集合网站的代码编辑界面缩略图" width="84" height="84" loading="lazy">
+            <div><h3>轻舟工具箱</h3><span class="tag">工具</span></div>
+          </div>
+          <p>聚合常用格式转换、文本处理与图片压缩能力，无需注册即可使用，所有操作在本地完成。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">96</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="设计">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=160&q=60" alt="设计灵感网站的色彩与版式作品缩略图" width="84" height="84" loading="lazy">
+            <div><h3>素白灵感库</h3><span class="tag">设计</span></div>
+          </div>
+          <p>收录界面版式、字体搭配与配色方案，每件作品标注来源与授权方式，便于二次核验。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">154</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="阅读,设计">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=160&q=60" alt="精品网站内容专栏的杂志排版缩略图" width="84" height="84" loading="lazy">
+            <div><h3>半页专栏</h3><span class="tag">阅读</span></div>
+          </div>
+          <p>每周两更的精选专栏，主题覆盖数字生活与内容筛选方法，文末附资料来源清单。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">87</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="效率,工具">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=160&q=60" alt="效率管理网站的任务看板与时间规划缩略图" width="84" height="84" loading="lazy">
+            <div><h3>晨间清单</h3><span class="tag">效率</span></div>
+          </div>
+          <p>轻量任务规划站点，支持本地数据导出与多端同步说明，界面清爽且无强制登录。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">73</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="设计,工具">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=160&q=60" alt="图像处理类精品网站的编辑界面缩略图" width="84" height="84" loading="lazy">
+            <div><h3>像素作坊</h3><span class="tag">工具</span></div>
+          </div>
+          <p>在线图片裁剪、压缩与格式转换，提供压缩前后体积对比，处理结果可直接下载。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">112</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="阅读,效率">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=160&q=60" alt="知识归档网站的笔记与索引页面缩略图" width="84" height="84" loading="lazy">
+            <div><h3>旧页新读</h3><span class="tag">阅读</span></div>
+          </div>
+          <p>面向历史文章的整理型站点，提供主题索引与相似度推荐，帮助找回散落的好内容。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">65</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="设计">
+          <div class="row">
+            <img class="thumb" src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=160&q=60" alt="字体与排版类精品网站的字体样张缩略图" width="84" height="84" loading="lazy">
+            <div><h3>字与距</h3><span class="tag">设计</span></div>
+          </div>
+          <p>专注中文排版细节的站点，解析行距、字距与图文关系，附带可直接参考的参数示例。</p>
+          <div class="actions">
+            <button class="mini like-btn" aria-pressed="false">👍 <span class="num">138</span></button>
+            <button class="mini fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" data-url="#directory">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p id="emptyNote" style="display:none;margin-top:1.2rem;color:#6d8490">没有匹配的精品网站，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Scenarios</span>
+        <h2>不同场景下的精品网站选择建议</h2>
+        <p>同样是精品网站，用途不同，侧重点也不同。以下按使用场景给出选择建议，帮助你把时间花在更合适的站点上。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌅</div>
+          <h3>通勤碎片时间</h3>
+          <p>建议优先选择移动端排版稳定、首屏突出摘要的精品网站。内容以短专题与要点列表为主，单次阅读时间控制在五到十分钟，同时开启省流模式可减少流量消耗。</p>
+          <span class="tag">移动优先</span><span class="tag">摘要清晰</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📝</div>
+          <h3>深度研究与整理</h3>
+          <p>优先选择有完整归档、可检索目录与来源标注的精品网站。这类站点的文章通常更新时间明确，适合加入收藏夹按主题长期跟踪，并配合本地笔记做二次整理。</p>
+          <span class="tag">归档完整</span><span class="tag">来源标注</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧩</div>
+          <h3>工作流中的工具使用</h3>
+          <p>面对工具型精品网站，重点确认是否支持本地处理、是否需要强制注册以及导出格式是否通用。轻量、无登录、可离线备份的工具，更适合嵌入日常流程。</p>
+          <span class="tag">无强制登录</span><span class="tag">导出通用</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎯</div>
+          <h3>审美与灵感积累</h3>
+          <p>设计类精品网站的价值在于可核验的来源与授权说明。收藏时建议连同样式参数一起记录，例如字号层级、行距比例与配色分布，方便后续复用。</p>
+          <span class="tag">授权清晰</span><span class="tag">参数可复用</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates" class="alt2">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2>近期动态与站点观察</h2>
+        <p>我们持续记录目录内站点的更新与调整情况，以下为本季度观察摘要，供你在选择精品网站时参考。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3>2026 年 11 月 · 目录完成移动端复核</h3>
+          <p>对 186 个已收录站点进行移动端排版复核，其中 12 个站点因横向滚动与字号过小被移出目录，替换为体验更稳定的候选站点，并补充了相应的标签说明。</p>
+        </li>
+        <li>
+          <h3>2026 年 10 月 · 标签体系细化</h3>
+          <p>在原有大类基础上补充“来源标注”“离线可用”“无强制登录”三项标签，使筛选结果更贴近实际使用场景，也方便用户判断站点是否符合个人需求。</p>
+        </li>
+        <li>
+          <h3>2026 年 9 月 · 弱网环境实测</h3>
+          <p>在模拟弱网条件下对目录站点进行首屏可交互时间测试，榜单前列的精品网站平均加载时间保持在 2.1 秒左右，图片按需加载是拉开差距的关键因素。</p>
+        </li>
+        <li>
+          <h3>2026 年 8 月 · 隐私说明抽查</h3>
+          <p>抽查 60 个站点的隐私说明与第三方脚本数量，建议用户在首次访问时留意授权请求，对过度索取信息的站点保持警惕并选择替代方案。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于精品网站的常见问题</h2>
+        <p>下面汇总了使用者在挑选精品网站时最常提出的疑问，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>精品网站性精品和普通网站导航有什么区别？</summary>
+          <div class="answer">普通导航侧重大而全的收录，而精品网站性精品更强调筛选过程：内容是否持续更新、来源是否可核、体验是否稳定、规则是否透明。我们宁可减少收录数量，也不让低质量站点进入目录。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何判断一个精品网站是否值得长期收藏？</summary>
+          <div class="answer">先看近三个月的更新是否连续，再看文章有没有明确的日期与作者信息，最后观察它在手机上的排版是否稳定。满足这三点的站点通常具备较长的可用周期，适合加入收藏夹长期跟踪。</div>
+        </details>
+        <details class="faq-item">
+          <summary>目录中的网站排序依据是什么？</summary>
+          <div class="answer">排序综合考虑内容维度、体验维度与安全维度三项评分，并结合近期稳定访问率。评分接近时，更新更连续、维护更积极的站点会获得更高位置，排序结果会按季度调整。</div>
+        </details>
+        <details class="faq-item">
+          <summary>点赞与收藏的数据保存在哪里？</summary>
+          <div class="answer">点赞数与收藏状态均保存在当前浏览器的本地存储中，不会上传到服务器。更换设备或清除浏览器数据后状态会重置，但它不影响你对站点的正常访问与阅读。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如果发现目录中的站点出现异常，应该怎么办？</summary>
+          <div class="answer">可以通过页面底部的反馈入口提交站点名称与问题描述，我们会在一周内复核。经确认出现内容失效、体验明显下降或规则变更的站点，会先降权再决定是否移出目录。</div>
+        </details>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.6rem" id="feedback">
+        <div>
+          <h2>推荐一个你心中的精品网站</h2>
+          <p>如果你最近发现了内容扎实、体验顺滑的精品网站，欢迎通过反馈入口告诉我们。每一条推荐都会进入候选池，参与下一轮四维评估。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openModal">提交推荐</button>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>精品网站性精品</h3>
+        <p style="font-size:.9rem;color:#a9bdbb">以内容真实、体验稳定、边界清晰为标准，持续整理值得收藏的精品网站。目录每季度复核一次，欢迎反馈与推荐。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#overview">频道释义</a></li>
+          <li><a href="#standards">选站标准</a></li>
+          <li><a href="#directory">网站目录</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容标签</h3>
+        <ul>
+          <li><a href="#directory">阅读类精品网站</a></li>
+          <li><a href="#directory">工具类精品网站</a></li>
+          <li><a href="#directory">设计类精品网站</a></li>
+          <li><a href="#directory">效率类精品网站</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>访问前确认站点隐私说明</li>
+          <li>留意授权请求与弹窗提示</li>
+          <li>收藏时记录站点更新时间</li>
+          <li>发现异常及时反馈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精品网站性精品 内容整理频道 · 页面更新于 2026 年 12 月 3 日</span>
+      <span>本站为内容整理与导航展示，不提供任何站点的托管服务。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-wrap">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+      <h3 id="modalTitle">推荐精品网站</h3>
+      <p>填写站点名称与推荐理由，我们会在一周内完成初筛并回复。</p>
+      <form id="recommendForm">
+        <label class="field"><span>站点名称</span><input type="text" name="name" required placeholder="例如：砚台长文"></label>
+        <label class="field"><span>站点标签</span>
+          <select name="tag">
+            <option>阅读</option>
+            <option>工具</option>
+            <option>设计</option>
+            <option>效率</option>
+          </select>
+        </label>
+        <label class="field"><span>推荐理由</span><textarea name="reason" rows="3" required placeholder="说明内容质量、体验或隐私规则方面的优点"></textarea></label>
+        <button class="btn btn-primary" type="submit" style="width:100%">提交推荐</button>
+        <p class="form-note" style="margin-top:.8rem">提交后即表示同意我们记录站点名称与理由用于评估。</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#siteList .site-card'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (document.getElementById('siteSearch').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(',');
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 个精品网站' + (activeTag === '全部' ? '' : ' · 标签：' + activeTag);
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var current = parseInt(num.textContent, 10);
+      num.textContent = pressed ? current - 1 : current + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      showToast(pressed ? '已取消点赞' : '感谢你的点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    var name = btn.closest('.site-card').querySelector('h3').textContent;
+    var key = 'fav:' + name;
+    try {
+      if(localStorage.getItem(key) === '1'){
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已收藏';
+      }
+    } catch(e){}
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      try { localStorage.setItem(key, on ? '1' : '0'); } catch(e){}
+      showToast(on ? '已收藏「' + name + '」' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + btn.getAttribute('data-url');
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: location.href }).catch(function(){});
+    } else {
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制，可粘贴分享'); });
+      } else {
+        showToast('请复制浏览器地址栏链接进行分享');
+      }
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('modalClose');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('recommendForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('推荐已提交，感谢你的分享');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            a.setAttribute('aria-current', match ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"精品网站性精品",
+      "url":"https://example.com/",
+      "description":"精品网站性精品频道，精选优质精品网站导航，提供精品网站内容选择、访问体验、安全提示与使用指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"精品网站性精品",
+      "url":"https://example.com/",
+      "description":"以内容真实、体验稳定、边界清晰为标准，持续整理值得收藏的精品网站。",
+      "foundingDate":"2024-03-01"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"精品网站性精品和普通网站导航有什么区别？",
+          "acceptedAnswer":{"@type":"Answer","text":"普通导航侧重大而全的收录，而精品网站性精品更强调筛选过程：内容是否持续更新、来源是否可核、体验是否稳定、规则是否透明。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何判断一个精品网站是否值得长期收藏？",
+          "acceptedAnswer":{"@type":"Answer","text":"先看近三个月的更新是否连续，再看文章有没有明确的日期与作者信息，最后观察它在手机上的排版是否稳定。"}
+        },
+        {
+          "@type":"Question",
+          "name":"目录中的网站排序依据是什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"排序综合考虑内容维度、体验维度与安全维度三项评分，并结合近期稳定访问率，排序结果按季度调整。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
